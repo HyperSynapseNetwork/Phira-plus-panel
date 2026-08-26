@@ -26,6 +26,12 @@
 
 **Panel（Phira+ Panel）** 是 Phira+ 的管理 / 运维界面（admin/operations presentation），一个 **Nuxt 3 SPA**（`ssr:false`）。一句话数据所有权：**Panel 只消费 PPB 的 `/api/v1/admin/*` 与 Permission Manifest 渲染管理界面，权限解析永远由服务端（PPB）裁决，前端零硬编码权限全集。**
 
+> [!WARNING]
+> 本项目使用了**AI**进行开发
+
+> [!WARNING]
+> 本项目正处于**早期开发阶段**，不建议在生产环境部署
+
 ### 核心特性
 
 - **纯静态 SPA + 全站 noindex**：`ssr:false`，无运行时 Nitro/sitemap；反代模板为所有路由和 fallback 输出 `X-Robots-Tag`，HTML 与 `robots.txt` 提供第二、第三层防线。
