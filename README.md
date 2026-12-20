@@ -50,6 +50,7 @@
 | **部署** | [docs/deployment.md](docs/deployment.md)（SPA 构建 → 反代 / 静态托管 + noindex 头） |
 | **开发** | [docs/development.md](docs/development.md)（目录结构 / 页面 / API 客户端 / noindex 契约） |
 | **历史计划** | [docs/history/PHASE_A_PLAN.md](docs/history/PHASE_A_PLAN.md)（Phase A 实施计划存档） |
+| **HSN Docs** | [Phira+ 三件套 · Panel 文档](https://docs.phira.htadiy.com/services/phira-plus/panel.html)（概览、部署与参考；由本仓库 `docs/` 与 README 按 Release 同步生成） |
 
 ## 技术栈
 
